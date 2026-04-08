@@ -15,7 +15,7 @@ chmod +x /etc/profile.d/maven.sh
 sourch /etc/profile.d/maven.sh
 
 # version confirmation
-
+# i am shakeel
 mvn -version
 
 # #chatgpt script 
